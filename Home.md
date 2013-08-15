@@ -2,7 +2,7 @@ O Delibera é um plugin para [WordPress](http://wordpress.org) para democracia o
 
 ### Instalação
 
-* Baixe e descompacte o [arquivo](https://github.com/ethymos/delibera/archive/1.0.zip) da última versão do Delibera.
+* Baixe e descompacte o [arquivo](https://github.com/ethymos/delibera/archive/stable.zip) da última versão do Delibera.
 * Renomeie a pasta _src_ para _delibera_ e mova ela para dentro da pasta _plugins_ da sua instalação do WordPres.
 * Na interface de administração do WordPress, na página de plugins, ative o plugin Delibera
 
