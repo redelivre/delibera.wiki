@@ -34,16 +34,20 @@ por um número mínimo de usuários antes de entrarem em discussão.
 
 Na página "Notificações" é possível definir quais mensagens os usuários devem receber por e-mail para cada uma das etapas de uma pauta, bem como qual será o título e o texto de cada uma dessas mensagens.
 
+Ainda na interface de administração, no menu _Aparência -> Menus_ existe um meta box para adicionar um link no menu para a página do Delibera que lista todas as pautas. Se este meta box não estiver aparecendo, clique em "Opções de tela" e marque a opção "Delibera". Veja o screenshot abaixo.
+
+![Como adicionar um link para o Delibera no menu do WordPress](https://raw.github.com/ethymos/delibera/master/img/menus.png)
+
 ### Criação de pautas
 
-E por fim na página "Pautas" (http://delibera.hacklab.com.br/wp-admin/edit.php?post_type=pauta) é possível criar novas pautas ou editar aquelas que já existem. Uma pauta funciona de maneira semelhante a um post. Tendo a mais somente os intervalos de duração de cada um dos estágios e a quantidade de validações necessárias para que seja aprovada e entre em discussão.
+No Delibera é possível criar pautas de duas maneiras. Se a opção correspondente estiver habilitada, usuários do WordPress podem criar pautas através da interface pública clicando no link "Criar uma nova pauta" que aparece no canto superior esquerdo na página que lista as pautas. Além disso, os usuários com permissão podem criar ou editar pautas pela interface de administração na opção "Pautas" no menu.
 
-Na página que lista as pautas (http://delibera.hacklab.com.br/pauta/) deixamos uma pauta para cada estágio. Mas sugiro que vocês também criem uma pauta e simulem todo o seu ciclo de vida. Para facilitar isso, na página de pautas na interface de administração (http://delibera.hacklab.com.br/wp-admin/edit.php?post_type=pauta) existe um botão "Forçar fim de prazo" que muda o estágio da pauta.
+Uma pauta funciona de maneira semelhante a um post. Tendo a mais somente os intervalos de duração de cada um dos estágios e a quantidade de validações necessárias para que seja aprovada e entre em discussão. Para facilitar testes com o Delibera, existe na página que lista as pautas na interface de administração um botão "Forçar fim de prazo" para cada pauta. Este botão permite mudar a etapa de uma pauta sem precisar esperar o fim do prazo determinado.
 
-Ainda na página que lista as pautas na interface pública, existe um botão para que, caso a opção esteja habilitado, os usuários criem novas pautas.
+### Ciclo de vida de uma pauta
 
 Uma pauta quando criada entra primeiro em validação (se esta opção estiver habilitada). Neste estágio os usuários votam para decidir se está pauta deve ou não entrar em discussão. Uma vez atingido o número requisitado de validações ela entra automaticamente em discussão.
 
-Em uma pauta em discussão os usuários podem criar novos comentários que podem ser uma opinião ou então uma proposta de encaminhamento. Após o fim do prazo da discussão ela segue diretamente para votação dos encaminhamentos ou então se a opção de relatoria estiver habilitada, um relator deve revisar os encaminhamentos e escolher quais devem seguir para votação. O relator pode nessa fase criar novos encaminhamentos com base em mais de um proposto pelos usuários.
+Em uma pauta em discussão os usuários podem criar novos comentários que podem ser uma opinião ou então uma proposta de encaminhamento. Após o fim do prazo da discussão ela segue diretamente para votação dos encaminhamentos ou então, se a opção de relatoria estiver habilitada, um relator deve revisar os encaminhamentos e escolher quais devem seguir para votação. O relator pode nessa fase criar novos encaminhamentos com base em mais de um proposto pelos usuários.
 
 Por fim, os usuários votam nos encaminhamentos preferidos e ao fim do prazo a pauta é concluída e os encaminhamentos são exibidos ordenados pelo número de votos.
