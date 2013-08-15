@@ -32,7 +32,7 @@ por um número mínimo de usuários antes de entrarem em discussão.
 * _Número máximo de caracteres exibidos por comentário_: O número máximo de caracteres exibidos para cada comentário caso a opção acima esteja habilitada.
 * _Título da página de listagem de pautas e da página de uma pauta_: O título exibido na página que lista todas as pautas e na página individual de uma pauta.
 
-Na página "Notificações" (http://delibera.hacklab.com.br/wp-admin/admin.php?page=delibera-notifications) é possível definir quais são as mensagens enviadas por e-mail para os usuários que estão acompanhando as pautas em cada um dos estágios.
+Na página "Notificações" é possível definir quais mensagens os usuários devem receber por e-mail para cada uma das etapas de uma pauta, bem como qual será o título e o texto de cada uma dessas mensagens.
 
 ### Criação de pautas
 
