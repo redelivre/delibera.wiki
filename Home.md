@@ -12,7 +12,7 @@ Ele funciona em quatro momentos:
 O Delibera é ideal para quaisquer grupos de pessoas que precisem tomar decisões coletivas. Conselhos deliberativos, assembleias de condomínio, associações de bairro, movimentos sociais, coletivos, partidos políticos, mandatos, organizações colaborativas e governos.
 
 ### Índice
-* [Instalação](Instalação)
-* [Configuração do plugin](Configuração-do-plugin)
-* [Criação de pautas](Criação-de-pautas)
-* [Ciclo de vida de uma pauta](Ciclo-de-vida-de-uma-pauta)
+* [[Instalação|Instalação]]
+* [[Configuração do plugin|Configuração-do-plugin]]
+* [[Criação de pautas|Criação-de-pautas]]
+* [[Ciclo de vida de uma pauta|Ciclo-de-vida-de-uma-pauta]]
