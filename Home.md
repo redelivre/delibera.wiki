@@ -16,3 +16,4 @@ O Delibera é ideal para quaisquer grupos de pessoas que precisem tomar decisõe
 * [[Configuração do plugin|Configuração-do-plugin]]
 * [[Criação de pautas|Criação-de-pautas]]
 * [[Ciclo de vida de uma pauta|Ciclo-de-vida-de-uma-pauta]]
+* [Vídeo apresentando o funcionamento do Delibera](https://vimeo.com/73010975)
