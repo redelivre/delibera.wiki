@@ -19,5 +19,5 @@ O template _delibera-loop-archive.php_ permite mudanças no loop da _archive-pau
 ### Seleção
 
 O sistema permite a seleção do tema que deseja usar no plugin pelo seu painel de Configurações:
-
+![config-delibera](https://cloud.githubusercontent.com/assets/3632627/12385587/ea770cb6-bda4-11e5-9767-8daf6d42a580.png)
 
