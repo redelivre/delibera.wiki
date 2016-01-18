@@ -8,12 +8,14 @@ A estrutura básica do tema é formado por 3 templates:
 * single-pauta.php (uma pauta simples)
 * delibera_style.css (estilos)
 
-Caso algum desses arquivos não exista no tema, os templates padrão carregados serão os contidos no plugin:
+Caso algum desses arquivos não existam no tema, serão carregados os templates padrão contidos no tema padrão do plugin "Atenas":
 * archive-pauta.php
 * loop-pauta.php
 * delibera-loop-archive.php
 * single-pauta.php
 * delibera_style.css
+
+Aqui está o local onde isso é definido caso queiram mudar o tema padrão https://github.com/ethymos/delibera/blob/master/delibera_themes.php#L66
 
 O template _delibera-loop-archive.php_ permite mudanças no loop da _archive-pauta.php_.
 
