@@ -2,7 +2,7 @@ O projeto Delibera previu desde o início a criação de diversos temas visuais 
 
 ### Estrutura
 
-A estrutura básica do tema é formado por 3 templates:
+A estrutura básica do tema é formada por 3 templates:
 
 * archive-pauta.php (lista de pauta)
 * single-pauta.php (uma pauta simples)
