@@ -8,7 +8,7 @@ A estrutura básica do tema é formado por 3 templates:
 * single-pauta.php (uma pauta simples)
 * delibera_style.css (estilos)
 
-Caso algum desses arquivos não existam no tema, serão carregados os templates padrão contidos no tema padrão do plugin "Atenas":
+Caso algum desses arquivos não existam no tema, serão carregados os templates contidos no tema padrão do plugin "Atenas":
 * archive-pauta.php
 * loop-pauta.php
 * delibera-loop-archive.php
