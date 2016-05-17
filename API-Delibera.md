@@ -1,4 +1,6 @@
-# Plugins necessários para a configuração, que já estão mapeados como submodulos do wp-mu da redelivre:
+# API Delibera
+
+Plugins necessários para a configuração, que já estão mapeados como submodulos do wp-mu da redelivre:
 
 * wp-api
 * wp-api-enabler
@@ -15,15 +17,15 @@ Uma vez que o wp-api-enabler esta habilitado é necessários definir quais meta 
 
 Um problema que surgiu é que temos a informação da situação da pauta mepeada como uma tag. Vamos copiar a informação como um meta da pauta.
 
--- Usando a API
+Usando a API
 
 Note que o base url do wp-api é: /wp-json/wp/v2/...
 
--- Para listar as pautas
+Para listar as pautas
 
 /pautas
 
--- para lista apenas uma pauta
+para lista apenas uma pauta
 
 /pauta/:id
 
@@ -52,11 +54,11 @@ Note que o base url do wp-api é: /wp-json/wp/v2/...
 ** _links.replies.href - link para todos os comentários de uma pauta
 ...
 
--- Para listar todos os comentários de uma pauta
+Para listar todos os comentários de uma pauta
 
 /comments?post=:id
 
--- Abaixo descrevemos as infos contidas em cada um dos comentários:
+Abaixo descrevemos as infos contidas em cada um dos comentários:
 
 * id - numero indentiicador do comentário
 * post - o id do post
@@ -77,7 +79,7 @@ Note que o base url do wp-api é: /wp-json/wp/v2/...
 * _link.up.post_type - informação do tipo conteudo (deve ser pauta)
 * _link.up.href - link para o json da pauta dona deste comentário
 
--- Para listar todas as taxonomias publicas
+Para listar todas as taxonomias publicas
 
 /taxonomies
 
@@ -125,9 +127,9 @@ Campos
 ** _links.self.href - link este usuário
 ** _links.collection.href - acessar coleção de usuários
 
-# Exemplos
+### Exemplos
 
--- Exemplo de uma pauta ainda sem nenhum meta-post:
+Exemplo de uma pauta ainda sem nenhum meta-post:
 
 {
   "id": 12,
