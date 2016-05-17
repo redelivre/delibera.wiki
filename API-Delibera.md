@@ -47,11 +47,11 @@ para lista apenas uma pauta
 * ping_status - ?
 * tags - tags da pauta
 * _links - links da pauta
-** _links.self.href - o proprio link da pauta
-** _links.collection.href - link para a lista com todas as pautas
-** _links.about.href - descrição do tipo pauta
-** _links.author.href - link para o usuário
-** _links.replies.href - link para todos os comentários de uma pauta
+* _links.self.href - o proprio link da pauta
+* _links.collection.href - link para a lista com todas as pautas
+* _links.about.href - descrição do tipo pauta
+* _links.author.href - link para o usuário
+* _links.replies.href - link para todos os comentários de uma pauta
 ...
 
 Para listar todos os comentários de uma pauta
@@ -88,13 +88,13 @@ Para listar os conteudos de uma taxonomia especifica:
 taxonomies/<taxonomia>
 
 * slug da taxonomia - ex.: category, post_tag
-** name - nome de Category
-** slug - apelido de category
-** description - descrição de category
-** types - tipos de conteudo que utilizão category
-** hierarchical - se a taxonomia suporta hierarquia ou não
-** _links - alguns links
-*** _links.collection.href - acesso para a lista de taxonomias
+* name - nome de Category
+* slug - apelido de category
+* description - descrição de category
+* types - tipos de conteudo que utilizão category
+* hierarchical - se a taxonomia suporta hierarquia ou não
+* _links - alguns links
+* _links.collection.href - acesso para a lista de taxonomias
 
 É necessario estar logado para visualizar uma tax privadas, descobrimos isso com taxonomies/situacao:
 
@@ -131,7 +131,7 @@ Campos
 
 Exemplo de uma pauta ainda sem nenhum meta-post:
 
-{
+```{
   "id": 12,
   "date": "2016-05-17T17:23:54",
   "date_gmt": "2016-05-17T17:23:54",
@@ -203,4 +203,4 @@ Exemplo de uma pauta ainda sem nenhum meta-post:
       }
     ]
   }
-}
+}```
