@@ -1,0 +1,204 @@
+# Plugins necessários para a configuração, que já estão mapeados como submodulos do wp-mu da redelivre:
+
+* wp-api
+* wp-api-enabler
+
+Uma vez que o wp-api-enabler esta habilitado é necessários definir quais meta informações são necessárias:
+
+* curtir/descurtir
+* todos os tipos de prazos
+* votos
+* discuções
+* encaminhamentos
+* flow - ordem das situações
+* situação
+
+Um problema que surgiu é que temos a informação da situação da pauta mepeada como uma tag. Vamos copiar a informação como um meta da pauta.
+
+-- Usando a API
+
+Note que o base url do wp-api é: /wp-json/wp/v2/...
+
+-- Para listar as pautas
+
+/pautas
+
+-- para lista apenas uma pauta
+
+/pauta/:id
+
+* id - identificador da pauta
+* date - data de criação
+* date_gmt - data de criação da pauta no horario global
+* guid.rendered - url...
+* modified - data de modificação da pauta
+* modified_gmt - data de modificação da pauta no horario global
+* slug - apelido da pauta
+* type - tipo de conteudo
+* link - link para pauta no wp
+* title.rendered - titulo da pauta
+* content.rendered - conteudo da pauta
+* excerpt.rendered - sumário do conteudo
+* author - id do usuário que criou a pauta (dono da pauta)
+* featured_media - ?
+* comment_status - se a pauta esta aberta ou fechada para comentários - open - close (sempre open)
+* ping_status - ?
+* tags - tags da pauta
+* _links - links da pauta
+** _links.self.href - o proprio link da pauta
+** _links.collection.href - link para a lista com todas as pautas
+** _links.about.href - descrição do tipo pauta
+** _links.author.href - link para o usuário
+** _links.replies.href - link para todos os comentários de uma pauta
+...
+
+-- Para listar todos os comentários de uma pauta
+
+/comments?post=:id
+
+-- Abaixo descrevemos as infos contidas em cada um dos comentários:
+
+* id - numero indentiicador do comentário
+* post - o id do post
+* parent - ?
+* author - id do autor
+* author_name - nome do autor
+* author_url - url do autor
+* date - data da postagem do comentário
+* date_gmt - data global da postagem do comentário
+* content.rendered - conteudo do comentário
+* link - link do comentário no wp
+* status - status do comentário (approved - aprovado...)
+* type - tipo do conteudo - comentário
+* author_avatar_urls - url dos avatares do author do comentário
+* _links.self - link para o comentário atual, ou para este comentário
+* _link.collection - link para todos os comentários
+* _link.author - link para o json do usuário que realizou o comentário
+* _link.up.post_type - informação do tipo conteudo (deve ser pauta)
+* _link.up.href - link para o json da pauta dona deste comentário
+
+-- Para listar todas as taxonomias publicas
+
+/taxonomies
+
+Para listar os conteudos de uma taxonomia especifica:
+
+taxonomies/<taxonomia>
+
+* slug da taxonomia - ex.: category, post_tag
+** name - nome de Category
+** slug - apelido de category
+** description - descrição de category
+** types - tipos de conteudo que utilizão category
+** hierarchical - se a taxonomia suporta hierarquia ou não
+** _links - alguns links
+*** _links.collection.href - acesso para a lista de taxonomias
+
+É necessario estar logado para visualizar uma tax privadas, descobrimos isso com taxonomies/situacao:
+
+{
+  "code": "rest_forbidden",
+  "message": "Você não tem permissão para fazer isso.",
+  "data": {
+    "status": 403
+  }
+}
+
+Para listar os usuários
+
+/users
+
+para listar apenas um usuário
+
+/users/:id
+
+Campos
+
+* id - identificador do usuário
+* name - nome do usuário
+* url - url do usuário
+* description - descrição do usuário
+* link - link para a página do usuário no wp
+* slug - apelido do usuário
+* avatar_urls - urls dos usuários
+* _links - links do usuário
+** _links.self.href - link este usuário
+** _links.collection.href - acessar coleção de usuários
+
+# Exemplos
+
+-- Exemplo de uma pauta ainda sem nenhum meta-post:
+
+{
+  "id": 12,
+  "date": "2016-05-17T17:23:54",
+  "date_gmt": "2016-05-17T17:23:54",
+  "guid": {
+    "rendered": "http://redelivre.pure.za/?post_type=pauta&#038;p=12"
+  },
+  "modified": "2016-05-17T17:23:54",
+  "modified_gmt": "2016-05-17T17:23:54",
+  "slug": "pauta-fechada",
+  "type": "pauta",
+  "link": "http://redelivre.pure.za/blog/pauta/pauta-fechada/",
+  "title": {
+    "rendered": "Pauta Fechada"
+  },
+  "content": {
+    "rendered": "<p>vamos lá</p>\n"
+  },
+  "excerpt": {
+    "rendered": "<p>vamos lá</p>\n"
+  },
+  "author": 1,
+  "featured_media": 0,
+  "comment_status": "open",
+  "ping_status": "open",
+  "tags": [],
+  "_links": {
+    "self": [
+      {
+        "href": "http://redelivre.pure.za/wp-json/wp/v2/pautas/12"
+      }
+    ],
+    "collection": [
+      {
+        "href": "http://redelivre.pure.za/wp-json/wp/v2/pautas"
+      }
+    ],
+    "about": [
+      {
+        "href": "http://redelivre.pure.za/wp-json/wp/v2/types/pauta"
+      }
+    ],
+    "author": [
+      {
+        "embeddable": true,
+        "href": "http://redelivre.pure.za/wp-json/wp/v2/users/1"
+      }
+    ],
+    "replies": [
+      {
+        "embeddable": true,
+        "href": "http://redelivre.pure.za/wp-json/wp/v2/comments?post=12"
+      }
+    ],
+    "version-history": [
+      {
+        "href": "http://redelivre.pure.za/wp-json/wp/v2/pautas/12/revisions"
+      }
+    ],
+    "https://api.w.org/attachment": [
+      {
+        "href": "http://redelivre.pure.za/wp-json/wp/v2/media?parent=12"
+      }
+    ],
+    "https://api.w.org/term": [
+      {
+        "taxonomy": "post_tag",
+        "embeddable": true,
+        "href": "http://redelivre.pure.za/wp-json/wp/v2/tags?post=12"
+      }
+    ]
+  }
+}
