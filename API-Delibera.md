@@ -63,7 +63,26 @@ para lista apenas uma pauta
 * _links.about.href - descrição do tipo pauta
 * _links.author.href - link para o usuário
 * _links.replies.href - link para todos os comentários de uma pauta
-...
+* prazo_votacao - data final da votação
+* prazo_relatoria - data final da relatória
+* prazo_validacao - data final da validação (define o prazo para a proposta de pauta virar pauta )
+* prazo_discussao - data final para discução em torno da pauta
+* -prazo_eleicao_relator - data final para eleição do relator
+* delibera_numero_comments_votacao - numero de votos na pauta
+* delibera_numero_comments_relatoria - numero de propostas criadas durante a relatoria
+* delibera_numero_comments_validacao - numero de validações
+* delibera_numero_comments_discussao - numero de propostas de encaminhamento geradas na etapa de discussão
+* -delibera_numero_comments_eleicao_relator - numero total de votos durante o processo de relatoria
+* delibera_flow - fluxo da pauta
+* delibera_curtiram - vetor com ao menos os nomes dos usuários 
+* delibera_numero_curtir - numero de curtidas da pauta
+* delibera_descurtiram - vetor com ao menos os nomes dos usuários 
+* delibera_numero_discordar - numero de usuários que discordaram
+* delibera_numero_seguir - numero de usuários que seguiram a pauta
+* delibera_seguiram - lista dos usuários que seguiram a pauta
+* situacao - status da pauta
+
+Legenda: colocamos - nos campos que ainda não estão desenvolvidos;
 
 **Para listar todos os comentários de uma pauta**
 
