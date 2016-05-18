@@ -12,19 +12,17 @@ Uma vez que o wp-api-enabler esta habilitado é necessários definir quais meta 
 * prazo_validacao
 * prazo_discussao
 * prazo_eleicao_relator
-
 * delibera_numero_comments_votacao
 * delibera_numero_comments_relatoria
 * delibera_numero_comments_validacao
 * delibera_numero_comments_discussao
 * delibera_numero_comments_eleicao_relator
 * delibera_flow
-
-* situação
 * delibera_curtiram
 * delibera_numero_curtir
 * delibera_descurtiram
 * delibera_numero_discordar
+* **situação**
 
 Um problema que surgiu é que temos a informação da situação da pauta mapeada como uma taxonomia. Vamos copiar a informação como um meta da pauta, ou podemos inserir a taxonomia via wp-api - http://v2.wp-api.org/extending/custom-content-types/.
 
