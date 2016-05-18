@@ -5,7 +5,7 @@ Plugins necessários para a configuração, que já estão mapeados como submodu
 * wp-api
 * wp-api-enabler
 
-Uma vez que o wp-api-enabler esta habilitado é necessários definir quais meta informações são necessárias:
+Uma vez que o wp-api-enabler esta habilitado é necessários definir quais meta informações são necessárias, os metas abaixo são acessiveis em todas as pautas diretamente usando o nome abaixo:
 
 * prazo_votacao
 * prazo_relatoria
@@ -21,10 +21,10 @@ Uma vez que o wp-api-enabler esta habilitado é necessários definir quais meta 
 * delibera_flow
 
 * situação
-* curtir 
-* descurtir
-
-Para acessar essas infos na pauta basta usar os identificadores abaixo, ainda não foi possivel ver o curtir e o descurtir nos campos meta,pois não sabemos como ele esta sendo armazenado, vamos checar isso.
+* delibera_curtiram
+* delibera_numero_curtir
+* delibera_descurtiram
+* delibera_numero_discordar
 
 Um problema que surgiu é que temos a informação da situação da pauta mapeada como uma taxonomia. Vamos copiar a informação como um meta da pauta, ou podemos inserir a taxonomia via wp-api - http://v2.wp-api.org/extending/custom-content-types/.
 
