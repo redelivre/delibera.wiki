@@ -36,7 +36,7 @@ Note que o base url do wp-api é: /wp-json/wp/v2/...
 
 /pautas
 
-para lista apenas uma pauta
+**Para lista apenas uma pauta**
 
 /pauta/:id
 
