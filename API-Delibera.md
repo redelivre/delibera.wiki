@@ -22,25 +22,17 @@ Uma vez que o wp-api-enabler esta habilitado é necessários definir quais meta 
 * delibera_numero_curtir
 * delibera_descurtiram
 * delibera_numero_discordar
-* **situação**
+* situacao
 
-Um problema que surgiu é que temos a informação da situação da pauta mapeada como uma taxonomia. Vamos copiar a informação como um meta da pauta, ou podemos inserir a taxonomia via wp-api - http://v2.wp-api.org/extending/custom-content-types/.
-
-Ou ainda podemos pegar o status da pauta e colocar no json de alguma forma com:
-
-echo delibera_get_situacao($post->ID)->name;
-
-Outro ponto relevante é que o wp-api não mostra como extender ele para tipos de conteudo mostrando se teremos acesso aos posts_meta.
-
-Mas encontramos este conteudo que mostra como criar uma api do zero, parece que ele foge totalmente da nossa proposta, mas é uma alternativa:
+**Para o futuro:** Mas encontramos este conteudo que mostra como criar uma api do zero, parece que ele foge totalmente da nossa proposta, mas é uma alternativa:
 
 http://wordpress.stackexchange.com/questions/154843/wp-api-restfull-json-and-post-meta
 
-Usando a API
+**Usando a API**
 
 Note que o base url do wp-api é: /wp-json/wp/v2/...
 
-Para listar as pautas
+**Para listar as pautas**
 
 /pautas
 
@@ -73,11 +65,11 @@ para lista apenas uma pauta
 * _links.replies.href - link para todos os comentários de uma pauta
 ...
 
-Para listar todos os comentários de uma pauta
+**Para listar todos os comentários de uma pauta**
 
 /comments?post=:id
 
-Abaixo descrevemos as infos contidas em cada um dos comentários:
+**Abaixo descrevemos as infos contidas em cada um dos comentários:**
 
 * id - numero indentiicador do comentário
 * post - o id do post
@@ -98,13 +90,13 @@ Abaixo descrevemos as infos contidas em cada um dos comentários:
 * _link.up.post_type - informação do tipo conteudo (deve ser pauta)
 * _link.up.href - link para o json da pauta dona deste comentário
 
-Para listar todas as taxonomias publicas
+**Para listar todas as taxonomias publicas**
 
 /taxonomies
 
-Para listar os conteudos de uma taxonomia especifica:
+**Para listar os conteudos de uma taxonomia especifica:**
 
-taxonomies/<taxonomia>
+/taxonomies/<taxonomia>
 
 * slug da taxonomia - ex.: category, post_tag
 * name - nome de Category
@@ -115,8 +107,9 @@ taxonomies/<taxonomia>
 * _links - alguns links
 * _links.collection.href - acesso para a lista de taxonomias
 
-É necessario estar logado para visualizar uma tax privadas, descobrimos isso com taxonomies/situacao:
+É necessario estar logado para visualizar uma taxonomia privada, descobrimos isso com o path /taxonomies/situacao:
 
+ ```
 {
   "code": "rest_forbidden",
   "message": "Você não tem permissão para fazer isso.",
@@ -124,16 +117,17 @@ taxonomies/<taxonomia>
     "status": 403
   }
 }
+```
 
-Para listar os usuários
+**Para listar os usuários**
 
 /users
 
-para listar apenas um usuário
+**para listar apenas um usuário**
 
 /users/:id
 
-Campos
+**Campos**
 
 * id - identificador do usuário
 * name - nome do usuário
@@ -150,7 +144,8 @@ Campos
 
 Exemplo de uma pauta ainda sem nenhum meta-post:
 
-```{
+```
+{
   "id": 12,
   "date": "2016-05-17T17:23:54",
   "date_gmt": "2016-05-17T17:23:54",
@@ -222,4 +217,5 @@ Exemplo de uma pauta ainda sem nenhum meta-post:
       }
     ]
   }
-}```
+}
+```
