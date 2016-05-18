@@ -7,15 +7,36 @@ Plugins necessários para a configuração, que já estão mapeados como submodu
 
 Uma vez que o wp-api-enabler esta habilitado é necessários definir quais meta informações são necessárias:
 
-* curtir/descurtir
-* todos os tipos de prazos
-* votos
-* discuções
-* encaminhamentos
-* flow - ordem das situações
-* situação
+* prazo_votacao
+* prazo_relatoria
+* prazo_validacao
+* prazo_discussao
+* prazo_eleicao_relator
 
-Um problema que surgiu é que temos a informação da situação da pauta mepeada como uma tag. Vamos copiar a informação como um meta da pauta.
+* delibera_numero_comments_votacao
+* delibera_numero_comments_relatoria
+* delibera_numero_comments_validacao
+* delibera_numero_comments_discussao
+* delibera_numero_comments_eleicao_relator
+* delibera_flow
+
+* situação
+* curtir 
+* descurtir
+
+Para acessar essas infos na pauta basta usar os identificadores abaixo, ainda não foi possivel ver o curtir e o descurtir nos campos meta,pois não sabemos como ele esta sendo armazenado, vamos checar isso.
+
+Um problema que surgiu é que temos a informação da situação da pauta mapeada como uma taxonomia. Vamos copiar a informação como um meta da pauta, ou podemos inserir a taxonomia via wp-api - http://v2.wp-api.org/extending/custom-content-types/.
+
+Ou ainda podemos pegar o status da pauta e colocar no json de alguma forma com:
+
+echo delibera_get_situacao($post->ID)->name;
+
+Outro ponto relevante é que o wp-api não mostra como extender ele para tipos de conteudo mostrando se teremos acesso aos posts_meta.
+
+Mas encontramos este conteudo que mostra como criar uma api do zero, parece que ele foge totalmente da nossa proposta, mas é uma alternativa:
+
+http://wordpress.stackexchange.com/questions/154843/wp-api-restfull-json-and-post-meta
 
 Usando a API
 
