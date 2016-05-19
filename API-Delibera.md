@@ -23,6 +23,7 @@ Uma vez que o wp-api-enabler esta habilitado é necessários definir quais meta 
 * delibera_descurtiram
 * delibera_numero_discordar
 * situacao
+* data_resolucao
 
 **Para o futuro:** Mas encontramos este conteudo que mostra como criar uma api do zero, parece que ele foge totalmente da nossa proposta, mas é uma alternativa:
 
@@ -81,6 +82,7 @@ Note que o base url do wp-api é: /wp-json/wp/v2/...
 * delibera_numero_seguir - numero de usuários que seguiram a pauta
 * delibera_seguiram - lista dos usuários que seguiram a pauta
 * situacao - status da pauta
+* data_resolucao - quando a pauta acabou, ou seja se todo mundo votou a pauta já fecha (acabou)
 
 Legenda: colocamos - nos campos que ainda não estão desenvolvidos;
 
