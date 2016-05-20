@@ -128,17 +128,9 @@ Legenda: colocamos - nos campos que ainda não estão desenvolvidos;
 * _links - alguns links
 * _links.collection.href - acesso para a lista de taxonomias
 
-É necessario estar logado para visualizar uma taxonomia privada, descobrimos isso com o path /taxonomies/situacao:
-
- ```
-{
-  "code": "rest_forbidden",
-  "message": "Você não tem permissão para fazer isso.",
-  "data": {
-    "status": 403
-  }
-}
-```
+Para pegar custom terms necessário um plugin:
+https://br.wordpress.org/plugins/wp-rest-api-all-terms/
+resolvemos isso por meio do plugin, incluindo os campos que precisamos como resposta da rest
 
 **Para listar os usuários**
 
