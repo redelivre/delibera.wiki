@@ -1,3 +1,7 @@
+Autenticação para Produção
+
+Tentamos instalar o oauth1 para o wp-api além do oauth1, mas atualmente ele não esta funcionando com o wp-api na versão 2, estamos buscando uma solução para usar o oauth2.
+
 Autenticação para DEV
 
 2 opções:
