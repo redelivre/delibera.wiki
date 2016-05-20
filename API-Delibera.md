@@ -140,14 +140,6 @@ resolvemos isso por meio do plugin, incluindo os campos que precisamos como resp
 
 /users/:id
 
-**Para curtir uma pauta**
-
-/pautas/:pautaId/like
-
-**Como testar o like**
-
-curl —user user1:senha1 -X POST http://teste3.redelivre.ethymos.com.br/wp-json/wp/v2/pautas/17024/like
-
 **Campos**
 
 * id - identificador do usuário
@@ -160,6 +152,14 @@ curl —user user1:senha1 -X POST http://teste3.redelivre.ethymos.com.br/wp-json
 * _links - links do usuário
 ** _links.self.href - link este usuário
 ** _links.collection.href - acessar coleção de usuários
+
+**Para curtir uma pauta**
+
+/pautas/:pautaId/like
+
+**Como testar o like**
+
+curl —user user1:senha1 -X POST http://teste3.redelivre.ethymos.com.br/wp-json/wp/v2/pautas/17024/like
 
 ### Exemplos
 
