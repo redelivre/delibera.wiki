@@ -240,3 +240,26 @@ Exemplo de uma pauta ainda sem nenhum meta-post:
   }
 }
 ```
+
+## Criando Pautas
+
+`curl -H "Content-Type: application/json" --user user:senha -X POST http://exemplo.com.br/wp-json/wp/v2/pautas -d '{"title":"Nova Pauta","tema":"1","content":"Mussum Ipsum, cacilds vidis litro abertis. Manduma pindureta quium dia nois paga. Sapien in monti palavris qui num significa nadis i pareci latim. Diuretics paradis num copo é motivis de denguis. Casamentiss faiz malandris se pirulitá."}'`
+
+### Onde
+"tema":"1" Taxonomia = tema e id do term = 1
+
+## Like/Unlike
+
+### Pautas:
+`curl —user user:senha -X POST http://exemplo.com.br/wp-json/wp/v2/pautas/1/like`
+
+`curl —user user:senha -X POST http://exemplo.com.br/wp-json/wp/v2/pautas/1/unlike`
+
+"pautas/1" onde pautas é o tipo e 1 é o id da pauta
+
+### Comentários:
+`curl —user user:senha -X POST http://exemplo.com.br/wp-json/wp/v2/comments/1/like`
+
+`curl —user user:senha -X POST http://exemplo.com.br/wp-json/wp/v2/comments/1/unlike`
+
+"comments/1" onde comments é o tipo (comment) e 1 é o id do comentário
